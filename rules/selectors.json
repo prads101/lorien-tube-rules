@@ -1,0 +1,290 @@
+{
+  "schema": 1,
+  "revision": "2026-12-01.5",
+  "variants": {
+    "desktop": {
+      "hosts": [
+        "www.youtube.com",
+        "youtube.com"
+      ],
+      "cards": [
+        "ytd-rich-item-renderer",
+        "ytd-video-renderer",
+        "ytd-compact-video-renderer",
+        "ytd-grid-video-renderer",
+        "ytd-playlist-video-renderer",
+        "yt-lockup-view-model",
+        "ytd-playlist-panel-video-renderer"
+      ],
+      "links": [
+        "a#thumbnail[href]",
+        "a#video-title-link[href]",
+        "a#video-title[href]",
+        "a[href*='/watch?v=']",
+        "a[href^='/shorts/']"
+      ],
+      "anchors": [
+        "ytd-thumbnail",
+        "yt-thumbnail-view-model",
+        "#thumbnail",
+        "a[href*='/watch?v=']"
+      ],
+      "menuAnchors": [
+        ".ytLockupMetadataViewModelMenuButton",
+        ".yt-lockup-metadata-view-model__menu-button",
+        "ytd-menu-renderer#menu",
+        "ytd-menu-renderer",
+        "#menu"
+      ],
+      "skipCards": [
+        "ytd-playlist-renderer",
+        "ytd-compact-playlist-renderer",
+        "ytd-radio-renderer",
+        "ytd-compact-radio-renderer",
+        "yt-collection-thumbnail-view-model",
+        "a[href*='list=RD']:not([href*='index='])",
+        "a[href*='start_radio=1']"
+      ],
+      "avatarImg": [
+        "ytd-masthead #avatar-btn img",
+        "#avatar-btn img",
+        "ytd-masthead button#avatar-btn yt-img-shadow img"
+      ],
+      "headerActions": [
+        "#end #buttons",
+        "ytd-masthead #end",
+        "#masthead #end"
+      ],
+      "inlinePreview": [
+        "ytd-video-preview",
+        "#inline-preview-player",
+        "ytd-video-preview-loader"
+      ],
+      "rowCards": [
+        "ytd-playlist-video-renderer",
+        "ytd-playlist-panel-video-renderer"
+      ],
+      "nav": {
+        "guideButton": [
+          "ytd-masthead #guide-button button",
+          "#guide-button button",
+          "ytd-masthead button[aria-label='Guide']"
+        ],
+        "miniGuide": [
+          "ytd-mini-guide-renderer"
+        ],
+        "pageOffset": [
+          "ytd-page-manager"
+        ],
+        "backAnchors": [
+          "ytd-watch-metadata",
+          "#above-the-fold",
+          "#primary-inner"
+        ]
+      },
+      "hideShortsAndPosts": [
+        "ytd-reel-shelf-renderer",
+        "ytd-rich-shelf-renderer[is-shorts]",
+        "ytd-rich-item-renderer:has(a[href^=\"/shorts/\"])",
+        "ytd-post-renderer",
+        "ytd-backstage-post-thread-renderer"
+      ],
+      "cardMenuActions": {
+        "menuButton": [
+          "button[aria-label]",
+          "yt-icon-button button",
+          "button",
+          "yt-icon-button"
+        ],
+        "popupItems": [
+          "ytd-menu-service-item-renderer",
+          "yt-list-item-view-model",
+          "tp-yt-paper-item",
+          "[role='menuitem']"
+        ],
+        "watchLaterText": [
+          "save to watch later"
+        ],
+        "addToQueueText": [
+          "add to queue"
+        ]
+      },
+      "glassBars": [
+        "ytd-masthead #background",
+        "#masthead-container #background",
+        "ytd-masthead #frosted-glass",
+        "#frosted-glass"
+      ],
+      "cardSurfaces": [
+        "ytd-rich-item-renderer #content",
+        "ytd-video-renderer",
+        "ytd-compact-video-renderer",
+        "ytd-grid-video-renderer"
+      ],
+      "cardButtonsOnThumb": true,
+      "quickButtonsRow": true,
+      "watchSaveAnchor": [
+        "ytd-watch-metadata #top-level-buttons-computed",
+        "ytd-watch-metadata #actions-inner #menu",
+        "ytd-watch-metadata #actions-inner"
+      ],
+      "watchTitle": [
+        "ytd-watch-metadata h1 yt-formatted-string",
+        "ytd-watch-metadata h1",
+        "#above-the-fold #title h1",
+        "h1.ytd-watch-metadata"
+      ]
+    },
+    "mobile": {
+      "hosts": [
+        "m.youtube.com"
+      ],
+      "cards": [
+        "ytm-rich-item-renderer",
+        "ytm-video-with-context-renderer",
+        "ytm-compact-video-renderer",
+        "ytm-media-item",
+        "ytm-playlist-video-renderer",
+        "ytm-playlist-panel-video-renderer",
+        "yt-lockup-view-model",
+        "ytm-playlist-renderer",
+        "ytm-compact-playlist-renderer",
+        "ytm-radio-renderer",
+        "ytm-compact-radio-renderer",
+        "ytm-playlist-card-renderer"
+      ],
+      "links": [
+        "a[href*='/watch?v=']",
+        "a[href^='/shorts/']"
+      ],
+      "anchors": [
+        "ytm-thumbnail-cover",
+        "yt-thumbnail-view-model",
+        ".media-item-thumbnail-container",
+        "a[href*='/watch?v=']"
+      ],
+      "menuAnchors": [
+        ".ytLockupMetadataViewModelMenuButton",
+        "ytm-menu.media-item-menu",
+        ".media-item-menu",
+        "ytm-menu",
+        "button[aria-label='More actions']"
+      ],
+      "skipCards": [
+        "ytm-playlist-renderer",
+        "ytm-compact-playlist-renderer",
+        "ytm-radio-renderer",
+        "ytm-compact-radio-renderer",
+        "yt-collection-thumbnail-view-model",
+        "ytm-collection-thumbnail-view-model",
+        "a[href*='list=RD']:not([href*='index='])",
+        "a[href*='start_radio=1']"
+      ],
+      "headerActions": [
+        "ytm-mobile-topbar-renderer .mobile-topbar-header-content",
+        "ytm-mobile-topbar-renderer header",
+        "header.mobile-topbar-header"
+      ],
+      "inlinePreview": [
+        "ytm-video-preview",
+        "#inline-preview-player",
+        ".video-preview-container"
+      ],
+      "rowCards": [
+        "ytm-playlist-video-renderer",
+        "ytm-playlist-panel-video-renderer"
+      ],
+      "nav": {
+        "pivotBar": [
+          "ytm-pivot-bar-renderer"
+        ],
+        "pivotItem": [
+          "ytm-pivot-bar-item-renderer"
+        ],
+        "backAnchors": [
+          "ytm-slim-video-metadata-section-renderer",
+          "ytm-slim-video-information-renderer",
+          ".slim-video-metadata-header"
+        ]
+      },
+      "hideShortsAndPosts": [
+        "ytm-reel-shelf-renderer",
+        "ytm-shorts-lockup-view-model",
+        "ytm-backstage-post-thread-renderer",
+        "ytm-post-renderer"
+      ],
+      "cardMenuActions": {
+        "menuButton": [
+          "button[aria-label]",
+          "button"
+        ],
+        "popupItems": [
+          "ytm-menu-item",
+          "yt-list-item-view-model",
+          "[role='menuitem']",
+          "ytm-bottom-sheet-renderer button"
+        ],
+        "watchLaterText": [
+          "save to watch later"
+        ],
+        "addToQueueText": [],
+        "menuAnchors": [
+          ".ytLockupMetadataViewModelMenuButton",
+          ".media-item-menu",
+          "ytm-menu"
+        ],
+        "ownQueue": true,
+        "playNextButton": false
+      },
+      "cardButtonsOnThumb": true,
+      "hideTopBar": [
+        "ytm-mobile-topbar-renderer"
+      ],
+      "glassBars": [
+        "ytm-mobile-topbar-renderer",
+        ".mobile-topbar-header",
+        "ytm-pivot-bar-renderer",
+        "ytm-feed-filter-chip-bar-renderer",
+        ".chip-bar-contents",
+        "ytm-chip-cloud-renderer"
+      ],
+      "cardSurfaces": [
+        "ytm-rich-item-renderer",
+        "ytm-video-with-context-renderer",
+        "ytm-compact-video-renderer"
+      ],
+      "cardInset": "8px",
+      "watchTitle": [
+        "ytm-slim-video-information-renderer .slim-video-information-title",
+        "ytm-slim-video-information-renderer h2",
+        "h1.slim-video-information-title",
+        "ytm-slim-video-metadata-section-renderer h2",
+        "ytm-slim-video-metadata-section-renderer .title",
+        "h2.slim-video-information-title"
+      ],
+      "topBarReflow": [
+        "ytm-app{padding-top:0!important}",
+        "ytm-feed-filter-chip-bar-renderer,.chip-bar-contents{top:0!important}",
+        "#player-container-id,.player-container{top:0!important}"
+      ]
+    }
+  },
+  "theme": {
+    "_note": "Owner 2026-12-01 19:38: one look, True Black = YouTube's own dark theme (#0F0F0F ground), YouTube's red kept, frosted glass on the top/bottom bars only. Overrides YouTube's own colour variables; updates out-of-band with this file. Supersedes River Slate (2026-11-23, 2026-12-01 18:28). The page has no card surfaces; the silver cards are the app's own screens.",
+    "vars": {
+      "--yt-spec-base-background": "#0F0F0F",
+      "--yt-spec-general-background-a": "#0F0F0F",
+      "--yt-spec-general-background-b": "#0F0F0F",
+      "--yt-spec-general-background-c": "#181818",
+      "--yt-spec-raised-background": "#212121",
+      "--yt-spec-menu-background": "#282828",
+      "--yt-spec-brand-background-solid": "#0F0F0F",
+      "--yt-spec-brand-background-primary": "rgba(15,15,15,0.98)",
+      "--yt-spec-brand-background-secondary": "rgba(15,15,15,0.95)",
+      "--yt-spec-snackbar-background": "#333333",
+      "--yt-spec-badge-chip-background": "rgba(255,255,255,0.1)"
+    },
+    "glass": "rgba(15,15,15,0.85)",
+    "blur": "24px"
+  }
+}

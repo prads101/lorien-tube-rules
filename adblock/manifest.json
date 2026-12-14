@@ -1,8 +1,8 @@
 {
   "schema": 3,
   "adblockContract": 3,
-  "revision": "2026-12-13.1",
-  "builtAt": "2026-12-13T20:00:30.914Z",
+  "revision": "2026-12-14.1",
+  "builtAt": "2026-12-14T22:49:18.733Z",
   "engine": {
     "crate": "adblock",
     "version": "0.13.6",
@@ -13,23 +13,23 @@
     {
       "id": "ubo-filters",
       "from": "https://ublockorigin.github.io/uAssets/filters/filters.txt",
-      "bytes": 455179,
-      "sha256": "1cab5cf7b057db0f81403c5e020fabbc88dc8cf68c94b46d7f1cdcf550e65d44",
-      "version": "Fri, 11 Dec 2026 11:30:33 +0000"
+      "bytes": 455137,
+      "sha256": "2f18e5d8be2b2078d0851bcd12c627c336b60fe53a563a777dc3f8da69494a1e",
+      "version": "Mon, 14 Dec 2026 01:03:37 +0000"
     },
     {
       "id": "ubo-quick-fixes",
       "from": "https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt",
-      "bytes": 78076,
-      "sha256": "44e58dbbd3624f66a863d01c336bc09a589d7e983cb3b1609753281fb517258d",
-      "version": "Sun, 13 Dec 2026 05:54:11 +0000"
+      "bytes": 89944,
+      "sha256": "aa8937a6e280f333453087c4f53a7a441011b32cdc910573f03562ed18406586",
+      "version": "Mon, 14 Dec 2026 18:06:53 +0000"
     },
     {
       "id": "ubo-privacy",
       "from": "https://ublockorigin.github.io/uAssets/filters/privacy.txt",
-      "bytes": 186107,
-      "sha256": "b47cc75fd436c8ca83d3b813f0212835bc5098f46ff761f9c1534ec466de8262",
-      "version": "Sat, 12 Dec 2026 16:56:40 +0000"
+      "bytes": 186108,
+      "sha256": "971224fdf7095feb1888d44886023f105819fd16b2f7e2c48b5d090de4d258fb",
+      "version": "Mon, 14 Dec 2026 14:24:04 +0000"
     },
     {
       "id": "ubo-unbreak",
@@ -41,16 +41,16 @@
     {
       "id": "easylist",
       "from": "https://easylist.to/easylist/easylist.txt",
-      "bytes": 2189701,
-      "sha256": "65b15dc3e1e422008ad3e7709753238f74a50ecf192ec9fa13ed312e64e1c3be",
-      "version": "202612131942"
+      "bytes": 2136456,
+      "sha256": "a457e31a9b7d7d978ab155b8d063da2f5564369549617b2d2e9e7f43dad37f6a",
+      "version": "202612142236"
     },
     {
       "id": "easyprivacy",
       "from": "https://easylist.to/easylist/easyprivacy.txt",
-      "bytes": 1529530,
-      "sha256": "477f42ef012c665eb8038763cdd5df986eb5916571bad72f66ad2af73708153c",
-      "version": "202612131951"
+      "bytes": 1529627,
+      "sha256": "43336360398b93c3bb47aba1d58078b45c6b671e7d65eb1a7bf7ac619b1b5765",
+      "version": "202612142236"
     },
     {
       "id": "brave-specific",
@@ -61,8 +61,8 @@
     }
   ],
   "report": {
-    "contentRules": 1254,
-    "filterLines": 162546,
+    "contentRules": 1257,
+    "filterLines": 160417,
     "hosts": [
       {
         "host": "www.youtube.com",
@@ -97,15 +97,15 @@
           "bytes": 2376326
         },
         "brave-engine.dat": {
-          "sha256": "a92466dec2480c6e4cba4cdc8947aecfb9e33d3ee206e138cb6591c40809a5c2",
-          "bytes": 7065709
+          "sha256": "3e4afbc773f4d47f634ff8813e77b2680dc4d17af5d955d71272acdf2d5e07f5",
+          "bytes": 6982997
         },
         "brave-resources.json": {
           "sha256": "0b4bb589accdd4bbcbd6603c4a0692ba675e3800f1a65225d4fbf4187637df53",
           "bytes": 506585
         },
         "youtube-adblock.js": {
-          "sha256": "1f2d40d753d70e2368ebe8addcee2f6ef9fbef4a0fa53e26fcfbe6c0afeefb63",
+          "sha256": "ad60e2f731ef9316e6f6263510e24296e14a5793d061d78d57da2b72e7b4f858",
           "bytes": 175168
         }
       }
@@ -113,16 +113,16 @@
     "mac-wkwebview": {
       "artifacts": {
         "content-rules.json": {
-          "sha256": "494df2da94e5f9081dd34e598043cabe856f5eb691598cb8d4173fd4bc4fb210",
-          "bytes": 214086
+          "sha256": "5d634d4637369abab2b23c201d43eb2d2396ce122cc5e47377aeccef87d6ef00",
+          "bytes": 214679
         },
         "youtube-adblock.js": {
-          "sha256": "1f2d40d753d70e2368ebe8addcee2f6ef9fbef4a0fa53e26fcfbe6c0afeefb63",
+          "sha256": "ad60e2f731ef9316e6f6263510e24296e14a5793d061d78d57da2b72e7b4f858",
           "bytes": 175168
         }
       }
     }
   },
-  "published": "2026-12-13T20:03:46.143Z",
-  "expires": "2026-12-27T20:03:46.143Z"
+  "published": "2026-12-14T22:52:25.946Z",
+  "expires": "2026-12-28T22:52:25.946Z"
 }

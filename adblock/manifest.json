@@ -1,8 +1,8 @@
 {
   "schema": 3,
   "adblockContract": 3,
-  "revision": "2026-12-20.1",
-  "builtAt": "2026-12-20T10:54:49.389Z",
+  "revision": "2026-12-21.1",
+  "builtAt": "2026-12-21T13:06:28.850Z",
   "engine": {
     "crate": "adblock",
     "version": "0.13.6",
@@ -20,9 +20,9 @@
     {
       "id": "ubo-quick-fixes",
       "from": "https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt",
-      "bytes": 102966,
-      "sha256": "f1787b2d59b3c112a379a960264ad1900638be5a3cc2e2f43f2bea4ab5aaadb7",
-      "version": "Sun, 20 Dec 2026 08:31:51 +0000"
+      "bytes": 104046,
+      "sha256": "365ab90952952f85bd20dfa53109c5771097a081d46b4d4b1d85c796c8e5859e",
+      "version": "Mon, 21 Dec 2026 12:46:45 +0000"
     },
     {
       "id": "ubo-privacy",
@@ -41,16 +41,16 @@
     {
       "id": "easylist",
       "from": "https://easylist.to/easylist/easylist.txt",
-      "bytes": 2189615,
-      "sha256": "0ba7cae30ec1180d6c1e838247020da7f677c4edc850af6e46df17540baccde3",
-      "version": "202612201048"
+      "bytes": 2198860,
+      "sha256": "96ef441dd57aae6d004d893c43b8d3852fa5c33832b0527a610972043f439718",
+      "version": "202612211256"
     },
     {
       "id": "easyprivacy",
       "from": "https://easylist.to/easylist/easyprivacy.txt",
-      "bytes": 1532896,
-      "sha256": "b8291a8892fbeb605d094f87475ddea48ffc28b39f930620688d1e41ae1dcacc",
-      "version": "202612201048"
+      "bytes": 1533014,
+      "sha256": "15f2a6a2bea72a72cdb9ea4d1a20843dcd625936c75924ce3288fa07a5e46f79",
+      "version": "202612211256"
     },
     {
       "id": "brave-specific",
@@ -62,7 +62,7 @@
   ],
   "report": {
     "contentRules": 1272,
-    "filterLines": 162527,
+    "filterLines": 162936,
     "hosts": [
       {
         "host": "www.youtube.com",
@@ -97,15 +97,15 @@
           "bytes": 2376326
         },
         "brave-engine.dat": {
-          "sha256": "b216489cd94404b708a60bfcf1652312e5df68a882f7b3eb7eb59a28f38ac987",
-          "bytes": 7089037
+          "sha256": "0721edf8e6346667085cfbcb7ea4a7538169d880cc63c5159292525f2f2ab423",
+          "bytes": 7106901
         },
         "brave-resources.json": {
           "sha256": "0b4bb589accdd4bbcbd6603c4a0692ba675e3800f1a65225d4fbf4187637df53",
           "bytes": 506585
         },
         "youtube-adblock.js": {
-          "sha256": "082edbb9dbfaaaeb84db54405d840ae97f4665a549c867a9b0e2eac787d3f788",
+          "sha256": "e56c56bdad85372f1d681bc4edc738f58a9cde73819632c0c136d30cdcb52419",
           "bytes": 175158
         }
       }
@@ -113,16 +113,16 @@
     "mac-wkwebview": {
       "artifacts": {
         "content-rules.json": {
-          "sha256": "c4019b2ac12b01ea206b58866f1db8f4a87b0fea6540d4810253961a15969eee",
+          "sha256": "bce41d39d63402f4b0dda2503587f93c97cdbaaa451f350441f1742db9605d2a",
           "bytes": 217663
         },
         "youtube-adblock.js": {
-          "sha256": "082edbb9dbfaaaeb84db54405d840ae97f4665a549c867a9b0e2eac787d3f788",
+          "sha256": "e56c56bdad85372f1d681bc4edc738f58a9cde73819632c0c136d30cdcb52419",
           "bytes": 175158
         }
       }
     }
   },
-  "published": "2026-12-20T10:58:24.054Z",
-  "expires": "2027-01-03T10:58:24.054Z"
+  "published": "2026-12-21T13:09:30.757Z",
+  "expires": "2027-01-04T13:09:30.757Z"
 }

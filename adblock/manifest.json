@@ -1,8 +1,8 @@
 {
   "schema": 3,
   "adblockContract": 3,
-  "revision": "2026-12-21.1",
-  "builtAt": "2026-12-21T13:06:28.850Z",
+  "revision": "2026-12-22.1",
+  "builtAt": "2026-12-22T12:47:04.236Z",
   "engine": {
     "crate": "adblock",
     "version": "0.13.6",
@@ -20,16 +20,16 @@
     {
       "id": "ubo-quick-fixes",
       "from": "https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt",
-      "bytes": 104046,
-      "sha256": "365ab90952952f85bd20dfa53109c5771097a081d46b4d4b1d85c796c8e5859e",
-      "version": "Mon, 21 Dec 2026 12:46:45 +0000"
+      "bytes": 106036,
+      "sha256": "ffa8084760a5b53871cc377ba6af4bf429eb15a04e8ad8562593e87c5379bcad",
+      "version": "Tue, 22 Dec 2026 02:53:42 +0000"
     },
     {
       "id": "ubo-privacy",
       "from": "https://ublockorigin.github.io/uAssets/filters/privacy.txt",
-      "bytes": 186363,
-      "sha256": "a62ee1353a3d46f4b8f56c273d5cc935cbd27124821d0f946e2f43bac515b467",
-      "version": "Sun, 20 Dec 2026 10:16:25 +0000"
+      "bytes": 186386,
+      "sha256": "4d7818ea84db1decebd07a1d9770600c1b9dd9fdd1cc2e49d136426b8faa4f30",
+      "version": "Mon, 21 Dec 2026 19:44:04 +0000"
     },
     {
       "id": "ubo-unbreak",
@@ -41,16 +41,16 @@
     {
       "id": "easylist",
       "from": "https://easylist.to/easylist/easylist.txt",
-      "bytes": 2198860,
-      "sha256": "96ef441dd57aae6d004d893c43b8d3852fa5c33832b0527a610972043f439718",
-      "version": "202612211256"
+      "bytes": 2207398,
+      "sha256": "07e8df016042f5b4a857bef48fa7676566422b119ec47b001da71788c0f40738",
+      "version": "202612221232"
     },
     {
       "id": "easyprivacy",
       "from": "https://easylist.to/easylist/easyprivacy.txt",
-      "bytes": 1533014,
-      "sha256": "15f2a6a2bea72a72cdb9ea4d1a20843dcd625936c75924ce3288fa07a5e46f79",
-      "version": "202612211256"
+      "bytes": 1533610,
+      "sha256": "cf118337095a2b61fcaf4469281c326735cf98b6751c1410a941cda2eef6fac4",
+      "version": "202612221240"
     },
     {
       "id": "brave-specific",
@@ -62,19 +62,19 @@
   ],
   "report": {
     "contentRules": 1272,
-    "filterLines": 162936,
+    "filterLines": 163328,
     "hosts": [
       {
         "host": "www.youtube.com",
         "proceduralSkipped": 1,
         "scriptlets": 42,
-        "selectors": 16
+        "selectors": 17
       },
       {
         "host": "m.youtube.com",
         "proceduralSkipped": 1,
         "scriptlets": 18,
-        "selectors": 479
+        "selectors": 481
       }
     ],
     "lists": [
@@ -97,32 +97,32 @@
           "bytes": 2376326
         },
         "brave-engine.dat": {
-          "sha256": "0721edf8e6346667085cfbcb7ea4a7538169d880cc63c5159292525f2f2ab423",
-          "bytes": 7106901
+          "sha256": "19b04382274e2770c73010c023f16e55617e940a264d3e931917cf01ae38b43c",
+          "bytes": 7124877
         },
         "brave-resources.json": {
           "sha256": "0b4bb589accdd4bbcbd6603c4a0692ba675e3800f1a65225d4fbf4187637df53",
           "bytes": 506585
         },
         "youtube-adblock.js": {
-          "sha256": "e56c56bdad85372f1d681bc4edc738f58a9cde73819632c0c136d30cdcb52419",
-          "bytes": 175158
+          "sha256": "6a05cac929311a03c4c6fb4db331845f91d80e4b3a55a7ce8f7f8c08bcbe7f04",
+          "bytes": 175271
         }
       }
     },
     "mac-wkwebview": {
       "artifacts": {
         "content-rules.json": {
-          "sha256": "bce41d39d63402f4b0dda2503587f93c97cdbaaa451f350441f1742db9605d2a",
+          "sha256": "ad7ac5f18d444dab269fd55dc31a75fc0f209beed79257ac7ab6330cb7152750",
           "bytes": 217663
         },
         "youtube-adblock.js": {
-          "sha256": "e56c56bdad85372f1d681bc4edc738f58a9cde73819632c0c136d30cdcb52419",
-          "bytes": 175158
+          "sha256": "6a05cac929311a03c4c6fb4db331845f91d80e4b3a55a7ce8f7f8c08bcbe7f04",
+          "bytes": 175271
         }
       }
     }
   },
-  "published": "2026-12-21T13:09:30.757Z",
-  "expires": "2027-01-04T13:09:30.757Z"
+  "published": "2026-12-22T12:50:40.250Z",
+  "expires": "2027-01-05T12:50:40.250Z"
 }

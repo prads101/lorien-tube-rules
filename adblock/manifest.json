@@ -1,8 +1,8 @@
 {
   "schema": 3,
   "adblockContract": 3,
-  "revision": "2026-12-22.1",
-  "builtAt": "2026-12-22T12:47:04.236Z",
+  "revision": "2026-12-23.1",
+  "builtAt": "2026-12-23T12:25:04.991Z",
   "engine": {
     "crate": "adblock",
     "version": "0.13.6",
@@ -20,37 +20,37 @@
     {
       "id": "ubo-quick-fixes",
       "from": "https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt",
-      "bytes": 106036,
-      "sha256": "ffa8084760a5b53871cc377ba6af4bf429eb15a04e8ad8562593e87c5379bcad",
-      "version": "Tue, 22 Dec 2026 02:53:42 +0000"
+      "bytes": 107026,
+      "sha256": "5e18e0790e69aa771e435b469802d42e70f7086692405ae28efde9a74518e146",
+      "version": "Wed, 23 Dec 2026 03:13:29 +0000"
     },
     {
       "id": "ubo-privacy",
       "from": "https://ublockorigin.github.io/uAssets/filters/privacy.txt",
-      "bytes": 186386,
-      "sha256": "4d7818ea84db1decebd07a1d9770600c1b9dd9fdd1cc2e49d136426b8faa4f30",
-      "version": "Mon, 21 Dec 2026 19:44:04 +0000"
+      "bytes": 186523,
+      "sha256": "fd55d79c7e57656e7d755db482c7e228808f65774869de43c28735d4bab47a40",
+      "version": "Wed, 23 Dec 2026 06:38:10 +0000"
     },
     {
       "id": "ubo-unbreak",
       "from": "https://ublockorigin.github.io/uAssets/filters/unbreak.txt",
-      "bytes": 282295,
-      "sha256": "74681b917e18733b0f9084fb0dc967a7d19406a63718347ce134127537e646ab",
-      "version": "Tue, 15 Dec 2026 07:12:39 +0000"
+      "bytes": 282377,
+      "sha256": "60edfa35915e7e8eb02aa51573490e542519317a905272204572a266309e3e0d",
+      "version": "Wed, 23 Dec 2026 07:45:02 +0000"
     },
     {
       "id": "easylist",
       "from": "https://easylist.to/easylist/easylist.txt",
-      "bytes": 2207398,
-      "sha256": "07e8df016042f5b4a857bef48fa7676566422b119ec47b001da71788c0f40738",
-      "version": "202612221232"
+      "bytes": 2215447,
+      "sha256": "d443e2c9bb6fd8e505c54130eb2e0846a15b947b3de7703bf95b904ec8597c9a",
+      "version": "202612231214"
     },
     {
       "id": "easyprivacy",
       "from": "https://easylist.to/easylist/easyprivacy.txt",
-      "bytes": 1533610,
-      "sha256": "cf118337095a2b61fcaf4469281c326735cf98b6751c1410a941cda2eef6fac4",
-      "version": "202612221240"
+      "bytes": 1533827,
+      "sha256": "be0c417e3309d2230d2338fc08f28109bdaa1092cdaccf8495f0f06c94f0e9a6",
+      "version": "202612231214"
     },
     {
       "id": "brave-specific",
@@ -62,7 +62,7 @@
   ],
   "report": {
     "contentRules": 1272,
-    "filterLines": 163328,
+    "filterLines": 163697,
     "hosts": [
       {
         "host": "www.youtube.com",
@@ -97,15 +97,15 @@
           "bytes": 2376326
         },
         "brave-engine.dat": {
-          "sha256": "19b04382274e2770c73010c023f16e55617e940a264d3e931917cf01ae38b43c",
-          "bytes": 7124877
+          "sha256": "d036e659b0b615211502f961b9715182ade7e9e05ef395c849bedec19884b30e",
+          "bytes": 7140765
         },
         "brave-resources.json": {
           "sha256": "0b4bb589accdd4bbcbd6603c4a0692ba675e3800f1a65225d4fbf4187637df53",
           "bytes": 506585
         },
         "youtube-adblock.js": {
-          "sha256": "6a05cac929311a03c4c6fb4db331845f91d80e4b3a55a7ce8f7f8c08bcbe7f04",
+          "sha256": "c1605e8eb1c82388882ecb93204e30ca1a55d0aa9db24d224f5d24f1f0db79c3",
           "bytes": 175271
         }
       }
@@ -113,16 +113,16 @@
     "mac-wkwebview": {
       "artifacts": {
         "content-rules.json": {
-          "sha256": "ad7ac5f18d444dab269fd55dc31a75fc0f209beed79257ac7ab6330cb7152750",
+          "sha256": "f0a60ac9d094534c27ca1786f3c76d8c7eb1b7254d22d93249cea4deaa496be5",
           "bytes": 217663
         },
         "youtube-adblock.js": {
-          "sha256": "6a05cac929311a03c4c6fb4db331845f91d80e4b3a55a7ce8f7f8c08bcbe7f04",
+          "sha256": "c1605e8eb1c82388882ecb93204e30ca1a55d0aa9db24d224f5d24f1f0db79c3",
           "bytes": 175271
         }
       }
     }
   },
-  "published": "2026-12-22T12:50:40.250Z",
-  "expires": "2027-01-05T12:50:40.250Z"
+  "published": "2026-12-23T12:28:21.745Z",
+  "expires": "2027-01-06T12:28:21.745Z"
 }
